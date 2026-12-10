@@ -1,10 +1,11 @@
-mediapipe
+mediapipe==0.10.21      # the notebooks use the legacy mp.solutions API, which newer releases removed
+numpy<2                 # required by mediapipe 0.10.21
 opencv-python
-numpy
 pandas
-scikit-learn
+scikit-learn==1.6.1     # svc_model.pkl was pickled with this version
 scipy
 matplotlib
 joblib
-keyboard
-xgboost
+xgboost                 # xgb_model.pkl was pickled with an older XGBoost; re-run program.ipynb if you see a warning
+keyboard                # sends the space key to the game
+torch                   # only needed for dl_program.ipynb
