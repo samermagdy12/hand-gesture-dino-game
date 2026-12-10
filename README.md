@@ -28,7 +28,9 @@ Models are evaluated on a stratified 80 / 20 split of the dataset (189 images wi
 |----------------------------|-------------|---------------|
 | SVC (RBF, C = 7.9, gamma = 0.60) | 1.00  | 100 %         |
 | XGBoost                    | 0.993       | 100 %         |
-| PyTorch MLP (`42-128-64-2`)| -           | run `dl_program.ipynb` to reproduce |
+| PyTorch MLP (`42-128-64-2`)| -           | 100 %         |
+
+The MLP's best trial (lr = 0.065, momentum = 0.88) was selected on the same 38 validation images, so its score is slightly optimistic. 9 of the 25 random-search trials reached 100 %.
 
 The images are consecutive webcam frames from one session, so training and test images look almost the same.
 The perfect scores show that the two gestures are easy to separate, not how the model behaves with another person,
